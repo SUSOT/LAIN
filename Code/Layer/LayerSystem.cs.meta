@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 9f5c3b58d7fa4dd5a6e7dc822a4f9b27
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - layerEvent: {fileID: 11400000, guid: 5142112168325904b811a2bc293cf5eb, type: 2}
+  - stageEvent: {fileID: 11400000, guid: f37a2512be6e55842b211a59e25f9966, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
